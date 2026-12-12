@@ -1,0 +1,84 @@
+{
+  "entities": {
+    "invariant.registered_cli_only": {
+      "verifier_symbols": {
+        "tests::cliRunner.test::cli_runner::rejects_unregistered_tool": {
+          "file": "tests/cliRunner.test.ts",
+          "body_hash": "a323610a7da4aa399638a2eaa8f476125154e3f83068eca6536da196fcba274d"
+        }
+      }
+    },
+    "invariant.verifier_independence": {
+      "verifier_symbols": {
+        "tests::verifier.test::verifier::judges_only_fixed_criteria": {
+          "file": "tests/verifier.test.ts",
+          "body_hash": "c7981e612bc254b76fd1ef6b7454b136541e4bc7c5cebe6cf4e94488399d2e07"
+        }
+      }
+    },
+    "component.cli_tools": {
+      "signatures": {
+        "src::tools::cliRunner::CliRunner": {
+          "file": "src/tools/cliRunner.ts",
+          "signature_hash": "73fd65bb4c755e6b2acd15909f435f140722d9c279f4c94deba2410c90236eb4"
+        }
+      }
+    },
+    "component.engine": {
+      "signatures": {
+        "src::engine::engine::GoalCycleEngine": {
+          "file": "src/engine/engine.ts",
+          "signature_hash": "06abd73e804018fcde823d288f6a4bc9764c7f0e4b0a3266ae3b1007447f6858"
+        }
+      }
+    },
+    "component.front_desk": {
+      "signatures": {
+        "src::front::frontDesk::FrontDesk": {
+          "file": "src/front/frontDesk.ts",
+          "signature_hash": "aaa536735a6b06b58e97973dc7f5cd618ce9584dfa96c4d31e57ed1e92c6f962"
+        }
+      }
+    },
+    "component.knowledge": {
+      "signatures": {
+        "src::knowledge::knowledgeStore::KnowledgeStore": {
+          "file": "src/knowledge/knowledgeStore.ts",
+          "signature_hash": "f9c1cd9eb3b6a5fa8bdf0f2469ae20938c766b163bfe8bee5510bc5de641fad1"
+        }
+      }
+    },
+    "component.knowledge_history": {
+      "signatures": {
+        "src::knowledge::history::KnowledgeHistory": {
+          "file": "src/knowledge/history.ts",
+          "signature_hash": "af641cf91398a9e1c3bfe1253c7caa4889e75e235f9956f5a0c610a3429a5bb2"
+        }
+      }
+    },
+    "component.planner": {
+      "signatures": {
+        "src::planner::planner::Planner": {
+          "file": "src/planner/planner.ts",
+          "signature_hash": "3ee73bb397225d72c0557ca243042e2e6d7d9978969d7d5a4c5631f4d90c1173"
+        }
+      }
+    },
+    "component.verifier": {
+      "signatures": {
+        "src::verifier::verifier::Verifier": {
+          "file": "src/verifier/verifier.ts",
+          "signature_hash": "c1b26e8b9b59ed3cf39db05522d70bd02d8324151f126651108f094e7f8f67b4"
+        }
+      }
+    },
+    "component.worker": {
+      "signatures": {
+        "src::worker::worker::Worker": {
+          "file": "src/worker/worker.ts",
+          "signature_hash": "feca38db048f2d77baca08ef23ef3581e165c2ff9db6feca2c67b53a0a93f8a9"
+        }
+      }
+    }
+  }
+}
